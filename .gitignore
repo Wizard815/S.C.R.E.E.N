@@ -1,0 +1,3 @@
+firmware/build/
+firmware/.pio/
+firmware/include/secrets.h
